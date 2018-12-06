@@ -29,7 +29,7 @@
 
 
 ### `board_follows`
-(joins table)
+
 |   column name	| data type	|  specs	|  notes 	|   
 |---	|---	|---	|---	|
 | board_id  	|integer	|  not null, add index 	|   	|
@@ -38,7 +38,7 @@
 
 
 ### `user_follows`
-(joins table)
+
 |   column name	| data type	|  specs	|  notes 	|   
 |---	|---	|---	|---	|
 | follower_id  	| integer  	|   not null, add index	|  user_id 	|
@@ -46,20 +46,3 @@
 
 
 
-
-### boards
-|   column name	| data type	|  specs	|  notes 	|   
-|---	|---	|---	|---	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	| 
-|   	|   	|   	|   	|
-
-
-
-
-### boards
-|   column name	| data type	|  specs	|  notes 	|   
-|---	|---	|---	|---	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	| 
-|   	|   	|   	|   	|

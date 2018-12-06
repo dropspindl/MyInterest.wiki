@@ -12,8 +12,8 @@
 ### `boards`
 |   column name	| data type	|  specs	|  notes 	|   
 |---	|---	|---	|---	|
-|  title 	|  string 	|   null:false, unique:true	|   	|
-|  creator 	|   integer	|   null: false	|   user_id	| 
+|  title 	|  string 	|  not null, unique	|   	|
+|  creator 	|   integer	|  not null	|   user_id	| 
 |  description 	|   string	|   	|  not particularly necessary 	|
 |  privacy	|   boolean?	|   	|   BONUS	|
 

@@ -2,4 +2,4 @@
 
 * [MVP List](MVPs)
 * [Database schema](Database-Schema)
-* [State Shape](state)
+* [State Shape](Sample-State)

@@ -10,7 +10,7 @@
       2: {
         id: 2,
         title: "Embroidery",
-        description:
+        description:,
         creator: 17
       },
     },

@@ -6,7 +6,7 @@
 
 ### `users`
 
-* `GET /api/users/:user_id`
+* `GET /api/:username` (??? profile page)
 *  `POST /api/users` sign up 
 
 ### `session` 
@@ -19,9 +19,10 @@
 * `GET /api/:username/boards` show all the users boards
 * `POST api/:username/boards` create a board
 * `GET api/:username/:board_title` show a single board 
-* 
+* `PATCH api/:username/:board_title` show a single board 
 
 ### `pins`
 
 * `GET /api/pin/:pin_id` show an individual pin
+* `PATCH /api/pin/:pin_id` edit an individual pin
 

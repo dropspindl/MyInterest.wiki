@@ -38,7 +38,6 @@
 |---	|---	|---	|---	|
 |   `id`	        |   integer	|   	|   made automatically	|
 |   `creator_id`	        |   integer	|   	|   |
-| `image_url`  	| string  	| not null	|   MAY NOT NEED THIS	|
 | `title`  	| string  	| not null  	|   	| 
 | `body`  	|  text  	| 	|   	|
 | `link`  	| string 	|   	|   outside link	|

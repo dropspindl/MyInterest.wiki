@@ -1,4 +1,5 @@
-## Welcome to the wiki of my Pinterest clone
+## Welcome to the wiki for MyInterest
+This project is a Pinterest clone using React/Redux and populated with all my own crafts and projects!
 
 ### [Placeholder Link for live demo!](https://www.pinterest.com/edelmaned/)
 

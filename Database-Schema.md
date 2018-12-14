@@ -59,7 +59,17 @@
     * belongs to: pin
 
 
-### `user_follows`
+### `board_follows`
+
+|   column name	| data type	|  specs	|  notes 	|   
+|---	|---	|---	|---	|
+|   `id`	        |   integer	|   	|   made automatically	|
+| `board_id`  	|integer	|  not null, add index 	|   	|
+| `user_id`  	|integer   	| not null, add index  	|   	| 
+
+
+
+### BONUS `user_follows`
 
 |   column name	| data type	|  specs	|  notes 	|   
 |---	|---	|---	|---	|
@@ -69,15 +79,6 @@
 
     * belongs to: followed_user 
     * belongs to: follower
-
-
-### BONUS `board_follows`
-
-|   column name	| data type	|  specs	|  notes 	|   
-|---	|---	|---	|---	|
-|   `id`	        |   integer	|   	|   made automatically	|
-| `board_id`  	|integer	|  not null, add index 	|   	|
-| `user_id`  	|integer   	| not null, add index  	|   	| 
 
 
 

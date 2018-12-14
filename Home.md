@@ -1,7 +1,7 @@
 ## Welcome to the wiki for MyInterest
-This project is a Pinterest clone using React/Redux and populated with all my own crafts and projects!
+This project is a [Pinterest](https://www.pinterest.com/) clone using React/Redux and populated with all my own crafts and projects!
 
-### [Placeholder Link for live demo!](https://www.pinterest.com/edelmaned/)
+### [Live Demo on Heroku!](https://git.heroku.com/my-interest.git)
 
 * [MVP List](MVPs)
 * [Database schema](Database-Schema)
